@@ -59,7 +59,7 @@ if (isset($_POST['fetch_details'])) {
 }  
 
 if (isset($_POST['start_work'])) {
-    $id = $_POST['task_id'];
+    $id = intval($_POST['task_id']);
 
    
 
